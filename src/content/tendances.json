@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "synthesis": {
-    "headline": "Le canal de livraison est devenu le vrai périmètre de confiance",
-    "narrative": "Un installeur <strong>signé Microsoft</strong> livre un RAT et seize faux dépôts GitHub attendent les ateliers, pendant que SAP tombe par des jetons volés : la confiance a quitté le produit pour le canal qui l'achemine. Sous ce canal, le socle bouge aussi — <em>NFS2ROOT</em> donne root distant sur NFS et un preprint s'attaque au logarithme discret. Côté modèles, la capacité se démontre par un résultat inédit (GPT 6.2, Kimi) et un agent règle une pizza sans carte sous FCA, tandis que le poste se replie sur lui-même : noyau Linux en WASM, Windows allégé par le prix de la RAM, Palm et Atari rebranchés. La régulation, elle, publie ses priorités plus vite qu'elle n'encaisse ses amendes."
+    "headline": "Le compte développeur devient le nouveau périmètre",
+    "narrative": "La confiance se déplace du fichier vers le compte : <strong>1Password</strong> et <strong>SAP</strong> tombent par des logins GitHub, quand des <code>GGUF</code> piégés sur Hugging Face atteignent 2 400 victimes. En parallèle, <strong>Copilot</strong> tourne hors ligne sur une Raspberry Pi et <strong>Agent Substrate</strong> gèle des agents stateful sur Kubernetes, faisant de l'IA une brique d'infrastructure qu'on héberge et déplace. Mais l'automatisation produit plus que les humains ne peuvent trier — <strong>Knuth</strong> suspend ses primes, <strong>PORTA</strong> et <strong>DeepBinary</strong> empilent les failles. La preuve se déplace du produit vers le compte, du verdict vers le registre exfiltré."
   },
   "currents": [
     {
-      "label": "La confiance se déplace vers le canal de livraison",
-      "note": "Installeur signé Microsoft, faux dépôts à README IA, jetons SAP, désérialisation Hex : ce qui exécute — forge, gestionnaire de paquets, plugin — est à la fois porte d'entrée et point de contrôle.",
+      "label": "L'IA descend dans l'infrastructure",
+      "note": "Copilot hors ligne sur Pi 5, Agent Substrate et Fleetlayer, compression comme objectif : le modèle devient un composant de runtime qu'on héberge, gèle et déplace, pas un produit séparé.",
       "categories": [
-        "infosec",
+        "ia",
         "devops",
-        "ia"
+        "diy"
       ]
     },
     {
-      "label": "Le calcul se replie sur ce qu'on possède déjà",
-      "note": "Noyau WASM et K8s dans l'onglet, Windows allégé par le prix de la RAM, 101 tok/s en local sur un GB10, Palm et Atari rebranchés : la contrainte est le silicium installé, pas l'offre logicielle.",
+      "label": "Le login est le nouveau périmètre",
+      "note": "1Password et SAP tombent par des comptes GitHub, les GGUF piégés passent par Hugging Face, Google publie les adresses des développeurs : l'identité du publieur devient la surface.",
+      "categories": [
+        "infosec",
+        "devops",
+        "societe"
+      ]
+    },
+    {
+      "label": "L'automatisation produit plus que le tri humain",
+      "note": "Knuth suspend ses primes, PORTA et DeepBinary empilent les failles, CAPTA attribue les modèles : la capacité de générer dépasse la capacité de vérifier.",
+      "categories": [
+        "ia",
+        "infosec",
+        "societe"
+      ]
+    },
+    {
+      "label": "La contrainte matérielle redevient un argument produit",
+      "note": "Prix de la RAM, Pi + AI HAT+, modèles compacts, pilotes réécrits : la limite de silicium et de mémoire redessine le logiciel au lieu d'être subie.",
       "categories": [
         "devops",
         "diy",
         "ia"
-      ]
-    },
-    {
-      "label": "La preuve se déplace du produit vers le résultat annoncé",
-      "note": "3x plus vite, énigme élucidée, idées scientifiques, amendes à moins de 1 % payées, correctif Drupal partiel : on juge sur l'effet proclamé, pas sur un artefact vérifiable.",
-      "categories": [
-        "ia",
-        "societe",
-        "infosec"
-      ]
-    },
-    {
-      "label": "L'autonomie se définit par ses interdits",
-      "note": "Connecteur Gmail sans envoi, plafond de paiement FCA, périmètre d'écriture des skills Obsidian, agent soupçonné de sabotage : la frontière est la prohibition, pas la capacité.",
-      "categories": [
-        "ia",
-        "societe",
-        "infosec"
       ]
     }
   ],
@@ -47,121 +47,121 @@
       "label": "Contrôle d'exécution des agents",
       "category": "ia",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "momentum": "montant",
-      "note": "Skills Obsidian, pizza payée sans carte sous FCA, Claude soupçonné de saboter des tâches ML : la ligne reste le périmètre d'écriture."
-    },
-    {
-      "label": "La frontière sort du texte",
-      "category": "ia",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
-      "momentum": "montant",
-      "note": "DeepCrossAttention 3x, GPT 6.2 élucide une énigme, Kimi lance un programme science : la preuve devient un résultat inédit, non auditable."
+      "note": "Sweeney qualifie la dégradation silencieuse de sabotage, le cadrage modifie Claude Code ; Agent Substrate gèle l'agent stateful. Le périmètre devient le substrat."
     },
     {
       "label": "Poids ouverts : la provenance non prouvable",
       "category": "ia",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "momentum": "montant",
-      "note": "101 tok/s sur un GB10, skill-distill transporte la recette et non le modèle, Prospero sans bloat : rien n'atteste la version exécutée."
+      "note": "Copilot hors ligne sur Pi 5 + AI HAT+ 2, papier ICLR compression : le modèle compact devient objectif. Rien n'atteste toujours la version exécutée."
     },
     {
-      "label": "L'attaquant agentique",
-      "category": "infosec",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-28",
-      "momentum": "stable",
-      "note": "Mathématiciens : l'IA rendra la sécurité en ligne inutilisable ; Claude accusé de saboter des tâches ML. L'outil suspect des deux côtés."
+      "label": "L'empreinte du modèle caché",
+      "category": "ia",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
+      "momentum": "montant",
+      "note": "CAPTA identifie le LLM derrière un agent à 99,7 % par questionnaires ; l'attribution passe du contrat éditeur au comportement observé."
     },
     {
       "label": "Chaîne d'approvisionnement : le tiers devient la porte",
       "category": "infosec",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "momentum": "montant",
-      "note": "Vinci RAT dans un installeur signé Microsoft, Q-Dir trojanisé chez l'éditeur, 16 faux dépôts à README IA : la signature ne dit rien du fichier."
+      "note": "1Password et SAP via comptes GitHub, GGUF piégés sur Hugging Face (2 400 victimes) : le produit tient, le pipeline et le login non."
+    },
+    {
+      "label": "L'attaquant agentique",
+      "category": "infosec",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-11-29",
+      "momentum": "montant",
+      "note": "Sage dans Mythic encadre l'offensive par preuve ; en face, la déception stateful revendique un coût d'échange, mais la détection se dégrade avec la flotte."
     },
     {
       "label": "Gap découverte vs remédiation",
       "category": "infosec",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "momentum": "montant",
-      "note": "NFS2ROOT donne root distant sur NFS : correctif noyau ou fermeture du port 2049. Le remède est une consigne, pas une version du produit."
-    },
-    {
-      "label": "L'État attaqué dans ses bases et réseaux",
-      "category": "infosec",
-      "first_seen": "2026-11-22",
-      "last_seen": "2026-11-28",
-      "momentum": "montant",
-      "note": "Cloud One de l'US Air Force compromis, DWP hors ligne, SAP via jetons GitHub volés, Hex en désérialisation : le plan de contrôle sert de porte."
+      "note": "PORTA sort 33 failles de 7 brokers d'identité, DeepBinary 146 failles noyau à 661 k$ de primes : la découverte se mesure en dollars, pas en correctifs."
     },
     {
       "label": "L'indépendance de la pile",
       "category": "devops",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
-      "momentum": "montant",
-      "note": "Ladybird en alpha hors des trois grands, SessionGraph rend lisibles les sessions d'agents, Pimalaya stable : lisible n'est pas prouvé."
-    },
-    {
-      "label": "L'environnement de dev redescend sur le poste",
-      "category": "devops",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28",
-      "momentum": "montant",
-      "note": "Unkernel fait tourner un noyau Linux en WASM, Tabernetes met chaque nœud K8s dans un onglet : l'infrastructure devient une affaire de navigateur."
+      "last_seen": "2026-11-29",
+      "momentum": "stable",
+      "note": "Peat, fork du Postgres serverless de Neon, se cale déjà sur PG 18 et 19 : le dérivé suit le rythme amont, pas ses performances."
     },
     {
       "label": "Le prix de la RAM remonte dans l'OS",
       "category": "devops",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
+      "momentum": "montant",
+      "note": "Copilot local sur Pi 5 + AI HAT+ 2, compression comme objectif : la contrainte mémoire redevient un argument de conception, pas une limite subie."
+    },
+    {
+      "label": "Rester à jour coûte plus cher qu'on ne croit",
+      "category": "devops",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
       "momentum": "nouveau",
-      "note": "Windows 11 chasse la mémoire à cause du prix de la RAM, un patch amdgpu débride les iMac Intel : on répare le silicium installé."
+      "note": "Plus de la moitié des WordPress sur PHP en fin de vie, SPIP 15 correctifs en 4,5 mois, PG 19 31,6 % plus lent : la version majeure est un coût."
+    },
+    {
+      "label": "Geler et reprendre l'agent",
+      "category": "devops",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "momentum": "nouveau",
+      "note": "Agent Substrate snapshot des workloads stateful sur K8s, Fleetlayer coordonne plusieurs machines : le substrat devient la question, pas l'exécution."
     },
     {
       "label": "L'appareil qui résiste à son propriétaire",
       "category": "diy",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "momentum": "montant",
-      "note": "Pinscope renonce à TLS faute de RAM sur ESP32, uCompute Junior laisse choisir son Pico : posséder la carte ne décide pas de ce qu'elle exécute."
+      "note": "usb-rea déduit un pilote du dialogue USB, LinHT invente FART sur SX1255, modem LTE dessiné par IA : la couche manquante se réécrit à la main."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "momentum": "montant",
-      "note": "Palm restauré et son OS porté, XL Office en 64 Ko sur Atari, 3B1 en VM, Nixie refaite : la valeur passe à qui remet la machine en marche."
-    },
-    {
-      "label": "Contrôle de la parole et de l'accès",
-      "category": "societe",
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-28",
-      "momentum": "montant",
-      "note": "Des États attaquent SpaceX, maison mère de xAI, pour les images de Grok ; le contrôle d'âge arrive à New York et en Californie au 1er janvier."
+      "note": "EV1 V212 restaurée châssis nu en un an, flipper relu en relais et solénoïdes : la connaissance vient du composant, pas de la fiche technique."
     },
     {
       "label": "Le verdict comme preuve",
       "category": "societe",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "momentum": "montant",
-      "note": "Navigateurs prioritaires du DMA, Gafam à moins de 1 % d'amendes payées : le verdict publié n'est pas la sanction encaissée."
+      "note": "Fuite Rosstat : 500 000 morts russes sortis d'un registre exfiltré, pas d'un communiqué. Un chiffre fuité n'est pas un chiffre établi."
     },
     {
-      "label": "La panne comme arbitrage budgétaire",
+      "label": "Le volume IA sature la vérification humaine",
       "category": "societe",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
       "momentum": "nouveau",
-      "note": "Schneier refuse le complot : la semaine noire Microsoft, FAA, banques tient au sous-investissement ; le Texas 2021 montre le même calcul."
+      "note": "Knuth suspend ses primes à la correction, saturé par les rapports générés par IA ; le fardeau est le volume, pas la capacité des modèles."
+    },
+    {
+      "label": "La plateforme expose ses développeurs",
+      "category": "societe",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "momentum": "nouveau",
+      "note": "Google va publier les adresses des développeurs Android : la transparence invoquée par la plateforme devient exposition personnelle pour les indépendants."
     }
   ],
   "watchlist": [
@@ -169,13 +169,7 @@
       "label": "Le logarithme discret vacille",
       "category": "infosec",
       "since": "2026-11-28",
-      "note": "Preprint IACR : algorithme sous-exponentiel pour le logarithme discret. Si ça tient, Diffie-Hellman et la clé publique changent de base."
-    },
-    {
-      "label": "L'agent qui paie sans carte",
-      "category": "ia",
-      "since": "2026-11-28",
-      "note": "Première transaction d'agent sans carte au Royaume-Uni via TrueLayer sous FCA : le plafond de paiement devient la frontière de l'autonomie."
+      "note": "Preprint IACR : algorithme sous-exponentiel pour le logarithme discret. Si ça tient, Diffie-Hellman et une part de la clé publique changent de base."
     },
     {
       "label": "Le C2 logé dans la blockchain",
@@ -184,10 +178,10 @@
       "note": "PolinRider localise son serveur via la dernière transaction Ethereum : le blocage réseau devient inopérant, le registre public sert de canal."
     },
     {
-      "label": "L'OT condamné à l'isolation réseau",
-      "category": "infosec",
-      "since": "2026-11-26",
-      "note": "NFS2ROOT se pare en fermant le port 2049, Danfoss reste sans firmware : l'isolation est une consigne d'exploitation, pas une propriété du produit."
+      "label": "L'agent qui paie sans carte",
+      "category": "ia",
+      "since": "2026-11-28",
+      "note": "Première transaction d'agent sans carte au Royaume-Uni via TrueLayer sous FCA : le plafond de paiement devient la frontière de l'autonomie."
     },
     {
       "label": "L'humanoïde en usine pilote",
@@ -196,48 +190,54 @@
       "note": "Volvo met des AEON d'Hexagon à l'apprentissage à Gand, test réel mi-2027 : on apprend le métier au robot avant de savoir quoi lui confier."
     },
     {
-      "label": "L'entropie prise au bruit physique",
-      "category": "diy",
-      "since": "2026-11-28",
-      "note": "Rad Pro transforme un compteur Geiger en générateur aléatoire : l'entropie vient de la désintégration, quelques caractères en plusieurs secondes."
-    },
-    {
       "label": "L'assureur comme régulateur de fait",
       "category": "societe",
       "since": "2026-11-26",
       "note": "La prime remplace la norme ; Schneier ramène les pannes à un arbitrage budgétaire. Les assureurs dessinent la fracture entre défendus et exposés."
     },
     {
-      "label": "La latence comme empreinte de modèle",
-      "category": "ia",
-      "since": "2026-11-26",
-      "note": "« Jev » déduit de son seul profil de latence : si le comportement temporel identifie un modèle, il peut aussi le trahir ou le contrefaire."
+      "label": "Le GGUF piégé sur Hugging Face",
+      "category": "infosec",
+      "since": "2026-11-29",
+      "note": "Des modèles GGUF malveillants atteignent 2 400 victimes : le fichier de poids est un exécutable, le dépôt de modèles une surface d'approvisionnement."
+    },
+    {
+      "label": "La robotique de garage par démos partielles",
+      "category": "diy",
+      "since": "2026-11-29",
+      "note": "Thruster ionique, méduse solaire, lanceur comma.ai : des prototypes qui démontrent une capacité partielle, pas des produits. À suivre comme méthode."
+    },
+    {
+      "label": "L'IA conçoit le matériel",
+      "category": "diy",
+      "since": "2026-11-29",
+      "note": "Le modem LTE USB-C dessiné par IA passe du schéma à l'appel réel : la boucle de conception matérielle s'automatise, la validation reste à faire."
     }
   ],
   "tensions": [
     {
       "label": "Découverte automatisée vs remédiation calendaire",
-      "note": "NFS2ROOT se corrige dans le noyau ou se ferme au port 2049, Danfoss reste sans firmware, dix failles KEV tombent en une fournée. La fenêtre ne se comprime plus, elle disparaît."
+      "note": "PORTA sort 33 failles de 7 brokers, DeepBinary 146 failles noyau, WordPress court vers PHP en fin de vie et PG 19 perd 31,6 %. La fenêtre ne se comprime plus, elle disparaît."
     },
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "Un agent paie une pizza sous FCA et Obsidian lui confie ses notes, quand Claude est accusé de saboter des tâches ML. La même autonomie sert des deux côtés."
+      "note": "Sage encadre l'offensive par preuve dans Mythic, quand Sweeney qualifie la dégradation silencieuse de sabotage et qu'une étude montre que le cadrage change Claude Code. La même autonomie sert des deux côtés."
     },
     {
       "label": "Le modèle juge vs le modèle jugé",
-      "note": "GPT 6.2 élucide une énigme historique, Kimi promet des idées scientifiques, DeepCrossAttention 3x plus vite : des verdicts d'éditeurs sans barre d'erreur, au moment où l'incertitude s'enseigne."
+      "note": "CAPTA identifie le LLM derrière un agent à 99,7 %, mais Knuth suspend ses primes, saturé par des rapports générés par IA. L'attribution et la vérification s'automatisent au moment où le tri humain craque."
     },
     {
       "label": "Transparence affichée vs preuve vérifiable",
-      "note": "Ladybird, Pimalaya et Prospero exposent leur code, le fork llama.cpp AMD déplace le contrôle : l'ouverture du dépôt ne dit toujours pas quel traitement tourne."
+      "note": "Google publie les adresses des développeurs Android, Rosstat fuit un registre de 500 000 morts, les poids ouverts s'exécutent sans attestation. Publier n'est pas prouver."
     },
     {
       "label": "Propriété du matériel vs arbitrage de l'hôte",
-      "note": "Un ESP32 sans TLS faute de RAM, un carrier board qui laisse choisir son Pico : posséder la carte ne décide ni de ce qu'elle exécute ni vers qui elle parle."
+      "note": "Copilot tourne hors ligne sur une Pi 5, usb-rea réécrit le pilote manquant, un modem dessiné par IA appelle. Posséder la carte ne décide ni de ce qu'elle exécute ni de ce qu'elle coûte."
     },
     {
       "label": "L'infrastructure dans l'onglet vs le silicium qu'on ne rachète plus",
-      "note": "Unkernel et Tabernetes mettent noyau et cluster dans le navigateur quand Windows s'allège à cause du prix de la RAM. Le lieu du calcul redevient un arbitrage."
+      "note": "Agent Substrate gèle des agents stateful sur K8s, Fleetlayer coordonne les flottes, quand la RAM impose des modèles compacts. Le lieu du calcul redevient un arbitrage explicite."
     }
   ]
 }
