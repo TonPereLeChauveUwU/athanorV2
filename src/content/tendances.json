@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "synthesis": {
-    "headline": "On produit plus vite qu'on ne peut prouver",
-    "narrative": "Anthropic revendique une percée en cryptanalyse que le MIT réunit un panel pour décoder, quand des flottes d'agents attaquent P=NP et que Knuth suspend ses primes, saturé de rapports générés. Côté infra, la découverte de failles garde une longueur d'avance sur des correctifs partiels, et l'exposition devient un état permanent. Le DIY répond à sa manière : vara-by-ear recalcule les tables du modem fermé depuis le signal, plutôt que de les extraire. Partout, <strong>la capacité de produire dépasse celle de vérifier</strong> — et le tri humain n'est facturé à personne."
+    "headline": "L'IA est devenue une ligne de coût et de risque",
+    "narrative": "Le même jour, <strong>DoorDash</strong> annonce <strong>-98 %</strong> sur ses coûts de recherche LLM et <strong>React2Keys</strong> récolte 50 000 identifiants sur 400 organisations : l'IA est désormais un poste de dépense et une surface d'attaque, arbitrés par les mêmes contraintes de mémoire et d'exposition. Pendant que <strong>Claude</strong> est convoqué pour juger <strong>ML-KEM</strong>, un titre de papier fuité tient lieu de résultat et <strong>Cloudflare</strong> doit rassurer — la preuve se déplace du communiqué vers le dépôt qu'on clone, comme <code>nvdriver</code> ou <code>lumix-upd-toolkit</code>. En bas de la pile, le tiers reste la porte : <strong>Bazaarvoice</strong> chez <strong>dm</strong>, <strong>ScarlettGroup</strong> au <strong>CHU de Bordeaux</strong>, et un <em>opt-out</em> Google concédé plutôt qu'arbitré."
   },
   "currents": [
     {
-      "label": "La production dépasse la vérification",
-      "note": "Agents sur problèmes ouverts, failles découvertes plus vite que patchées, rapports IA saturant Knuth : le goulot est le tri humain, pas la génération.",
+      "label": "L'IA devient une ligne de coût et de risque",
+      "note": "DoorDash à -98 %, Kapitsa sur Apple Silicon, Llama 8B en homomorphe à 1,7 tok/s d'un côté ; React2Keys et TrojanPony de l'autre. Le même calcul — mémoire, prix, surface d'exposition — décide où tourne le modèle et qui l'atteint.",
       "categories": [
         "ia",
-        "infosec",
-        "societe"
-      ]
-    },
-    {
-      "label": "La preuve se déplace du document au comportement",
-      "note": "CAPTA identifie le LLM par questionnaire, pqscan lit la crypto dans le code machine, un commit tient lieu de papier. On juge ce qui s'exécute, plus ce qui est déclaré.",
-      "categories": [
-        "ia",
-        "infosec",
-        "societe"
-      ]
-    },
-    {
-      "label": "L'État délègue la ligne à des intermédiaires",
-      "note": "Quad9 quitte la France, la redevance BBC vise Netflix, ICE branche Flock sur les polices locales. Le privé tient une politique que l'État n'assume pas lui-même.",
-      "categories": [
-        "societe",
         "infosec",
         "devops"
       ]
     },
     {
-      "label": "Posséder la machine redevient un arbitrage",
-      "note": "Mac mini M6 à 1049€, Copilot hors ligne sur Pi 5, Nest ressuscité sans firmware : le matériel qu'on possède fixe ce qu'on peut exécuter et ce que ça coûte.",
+      "label": "La preuve se déplace du communiqué au dépôt",
+      "note": "Un titre de papier fuité contre un commit, Roc 0.1.0 après huit ans, nvdriver en Rust clean-room, lumix-upd-toolkit vérifié sur 18 boîtiers. Ce qui se clone et s'exécute se vérifie ; le reste reste une annonce.",
       "categories": [
+        "ia",
         "devops",
+        "diy"
+      ]
+    },
+    {
+      "label": "Le tiers porte la politique que l'État n'assume pas",
+      "note": "Bazaarvoice expose les clients de dm, easyDNS rend les clés AWS de ses clients, ScarlettGroup revendique 4 millions de fiches au CHU. Google concède un opt-out, l'Inde perquisitionne un rail stablecoin : la responsabilité glisse vers l'intermédiaire.",
+      "categories": [
+        "infosec",
+        "societe",
+        "devops"
+      ]
+    },
+    {
+      "label": "Rouvrir la couche fermée devient un geste de sécurité",
+      "note": "Bae remplace l'appli du Monsieur Cuisine, lumix-upd-toolkit re-signe des firmwares, nvdriver réécrit le pilote Nvidia, pqscan lit la crypto sans sources. L'auditabilité commence là où le firmware cesse d'être une boîte noire.",
+      "categories": [
         "diy",
-        "ia"
+        "devops",
+        "infosec"
       ]
     }
   ],
@@ -47,121 +47,121 @@
       "label": "Cryptanalyse : la percée annoncée",
       "category": "ia",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "momentum": "montant",
-      "note": "Anthropic revendique une percée, le MIT monte un panel pour la décoder ; tout passe par un commit, sans papier. Annoncée n'est pas vérifiée."
+      "note": "Titre de papier fuité, 21 cryptographes mobilisés, Cloudflare rassure : toujours ni manuscrit ni reproduction publique."
     },
     {
       "label": "Agents lancés sur les problèmes ouverts",
       "category": "ia",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "momentum": "nouveau",
-      "note": "Crowdsourcing d'agents sur P=NP, Claude et un candidat planète naine : la production de candidats explose, le tri humain reste le goulot."
+      "last_seen": "2026-12-01",
+      "momentum": "montant",
+      "note": "CrowdGPT, AlexNot en pur symbolique, Claude Code en équipe : les candidats explosent, le tri humain reste le goulot."
     },
     {
       "label": "L'efficacité d'inférence, nouveau champ de bataille",
       "category": "ia",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
+      "momentum": "montant",
+      "note": "DoorDash -98 %, Kapitsa sur Apple Silicon, Llama 8B en homomorphe à 1,7 tok/s : la confidentialité devient une ligne de coût."
+    },
+    {
+      "label": "L'IA industrialise l'attaque",
+      "category": "infosec",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
       "momentum": "nouveau",
-      "note": "7,5x de débit à sortie identique, Mac mini M6 à 1049€ contre 699€ en M4 : l'arbitrage passe du modèle au matériel et à la mémoire."
+      "note": "React2Keys 50k identifiants/400 orgs, Godfather Tech 182 banques, TrojanPony 487 dépôts : l'IA repère les cibles, pas seulement l'exploit."
     },
     {
       "label": "Chaîne d'approvisionnement : le tiers devient la porte",
       "category": "infosec",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "momentum": "montant",
-      "note": "2 Md d'identifiants exposés, KARTE chez New Balance, Cloud One de l'US Air Force : le produit tient, le tiers et le login non."
+      "note": "easyDNS et les clés AWS de ses clients, SAP sur GitHub, Bazaarvoice chez dm, ScarlettGroup au CHU : la fuite se mesure au fournisseur."
     },
     {
       "label": "L'exposition comme état permanent",
       "category": "infosec",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "momentum": "nouveau",
-      "note": "Jagex, New Balance, 2 Md d'identifiants : la fuite n'est plus un incident isolé mais un état ; l'aveu partiel reste la norme."
+      "last_seen": "2026-12-01",
+      "momentum": "montant",
+      "note": "4 millions de fiches revendiquées contre 30 Go reconnus au CHU de Bordeaux : l'écart devient la variable la plus difficile à auditer."
     },
     {
       "label": "L'inventaire post-quantique",
       "category": "infosec",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "momentum": "nouveau",
-      "note": "Cloudflare publie l'adoption PQC, pqscan lit la crypto dans le firmware sans sources : l'enjeu n'est plus la primitive mais l'inventaire."
+      "last_seen": "2026-12-01",
+      "momentum": "montant",
+      "note": "Cloudflare publie « PQ is still safe », 21 cryptographes et un CIRG se forment : l'enjeu glisse de la primitive à la divulgation."
     },
     {
       "label": "Gap découverte vs remédiation",
       "category": "infosec",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "momentum": "montant",
-      "note": "vciy classe 9 avis en fermés/partiels/ouverts, FortiGate HA par configuration, Firefox 28 failles : la remédiation ne tient plus le calendrier."
+      "note": "CISA KEV sur Rejetto HFS et TYPO3, WP Rocket exploité, RabbitMQ 9.1, RubyGems : la ligne passe d'exploité à pas-encore-vu."
+    },
+    {
+      "label": "Le noyau Linux comme surface de réécriture",
+      "category": "devops",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "momentum": "nouveau",
+      "note": "Throttling TCP caché traqué à la main chez CDN77, nvdriver Nvidia clean-room en Rust : diagnostiquer l'émergent ou réécrire la confiance."
     },
     {
       "label": "L'indépendance de la pile",
       "category": "devops",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-30",
-      "momentum": "montant",
-      "note": "Usine de dev personnelle, OpenWeave ressuscite les Nest sans firmware, goestools en un script : l'auto-hébergement devient une pile complète."
-    },
-    {
-      "label": "Le failover se pratique",
-      "category": "devops",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "momentum": "nouveau",
-      "note": "Faire tourner le failover au quotidien, usrsctp sort SCTP du noyau : la redondance devient un réglage exercé, pas une case d'archi."
+      "last_seen": "2026-12-01",
+      "momentum": "stable",
+      "note": "gh-stats en SVG auto-hébergeable, fieldforge dans KiCad, Roc 0.1.0 après huit ans : livrer du cloneable plutôt que du communiqué."
     },
     {
       "label": "Le prix de la RAM remonte dans l'OS",
       "category": "devops",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "momentum": "montant",
-      "note": "Mac mini M6 à 1049€ contre 699€ en M4, 7,5x de débit : la contrainte mémoire et le prix redeviennent des arguments de conception."
+      "note": "DoorDash -98 %, Kapitsa sur Apple Silicon, homomorphe à 1,7 tok/s : mémoire, prix et exposition des données deviennent les arbitres."
     },
     {
       "label": "L'appareil qui résiste à son propriétaire",
       "category": "diy",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "momentum": "montant",
-      "note": "vara-by-ear recalcule les tables du modem VARA depuis le signal, Meridian localise en TDoA, LinHT fait du TCP/IP sur 162 km : le fermé se réécrit."
+      "note": "lumix-upd-toolkit sur 18 modèles, Bae sur le Monsieur Cuisine, Thermal Master P3 Lite : le firmware cède, l'appli du vendeur non."
     },
     {
       "label": "Reconstruire pour comprendre",
       "category": "diy",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "momentum": "montant",
-      "note": "Rouse Clock ESP32, Z2RAM en DRAM 1T, interféromètre à diode unique : la preuve se fait au banc, pas dans la fiche technique."
+      "note": "AIS sur Commodore 128, 3D sur Windows CE, teardown MVX-450, compresseur de Prius en treuil : la documentation fait la longévité."
     },
     {
       "label": "Le volume IA sature la vérification humaine",
       "category": "societe",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "momentum": "montant",
-      "note": "workslop et tokenmaxxing : 15 min gagnées, 35 perdues par l'organisation ; comme Knuth, le goulot est le tri humain, pas la génération."
+      "note": "Claude saboterait les tâches ML, une session devient une équipe d'agents : la production dépasse le tri humain."
     },
     {
-      "label": "La surveillance automatisée décide",
+      "label": "La gouvernance de l'IA cherche son arbitre",
       "category": "societe",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
       "momentum": "nouveau",
-      "note": "ICE branche Flock sur les polices locales, un chercheur arrêté malgré un dossier irréprochable : la conformité ne protège plus du signal machine."
-    },
-    {
-      "label": "L'État fait porter le coût aux intermédiaires",
-      "category": "societe",
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
-      "momentum": "nouveau",
-      "note": "Quad9 quitte la France plutôt que de bloquer, la redevance BBC viserait Netflix : l'intermédiaire porte une politique que l'État n'assume pas."
+      "note": "Schneier renvoie au système économique, OpenAI énonce un principe sans arbitre, Google concède un opt-out partiel : le contrôle est concédé."
     }
   ],
   "watchlist": [
@@ -194,32 +194,50 @@
       "category": "diy",
       "since": "2026-11-30",
       "note": "Z2RAM empile des couches de DRAM 1T à corps flottant pour se passer du condensateur : si ça tient, la densité mémoire change de base."
+    },
+    {
+      "label": "Le skill d'agent comme unité de compromission",
+      "category": "infosec",
+      "since": "2026-12-01",
+      "note": "TrojanPony passe par des skills d'agents de code dans 487 dépôts : l'unité à vérifier n'est plus le paquet mais l'outil qu'on installe."
+    },
+    {
+      "label": "Le stablecoin comme infrastructure de règlement",
+      "category": "societe",
+      "since": "2026-12-01",
+      "note": "L'ED indienne perquisitionne avant tout dossier sur une route USDT/USDC de 426 M$ : le registre public devient un rail de transfert."
+    },
+    {
+      "label": "L'inférence confidentielle comme ligne de coût",
+      "category": "ia",
+      "since": "2026-12-01",
+      "note": "Llama 3.1 8B servi en chiffrement homomorphe à 1,7 tok/s : la confidentialité devient un prix mesurable, pas un argument marketing."
     }
   ],
   "tensions": [
     {
       "label": "Découverte automatisée vs remédiation calendaire",
-      "note": "vciy montre des CVE closes qui laissent une porte ouverte, FortiGate HA se corrige par configuration, Firefox empile 28 failles. La fenêtre ne se comprime plus, elle disparaît."
+      "note": "CISA classe Rejetto HFS et TYPO3 au KEV, WP Rocket est exploité avant que le patch n'arrive, RabbitMQ laisse passer sans identifiants. La fenêtre entre divulgation et exploitation ne se comprime plus, elle a disparu."
     },
     {
       "label": "Percée annoncée vs percée reproduite",
-      "note": "Anthropic revendique une percée en cryptanalyse via un commit, le MIT réunit un panel pour la décoder. Sans papier ni reproduction, l'annonce est un signal, pas un résultat."
+      "note": "Un titre de papier fuité sur X tient lieu de résultat, 21 cryptographes sont mobilisés pour l'évaluer, Cloudflare doit démentir. Sans manuscrit ni reproduction, l'annonce reste un signal."
     },
     {
       "label": "Le gain local vs la dette collective",
-      "note": "Un rédacteur gagne 15 min, cinq relecteurs en perdent 50 : l'organisation recule de 35 min. Comme Knuth saturé de rapports IA, la production dépasse le tri."
+      "note": "DoorDash coupe 98 % de ses coûts de recherche quand une session Claude Code devient une équipe d'agents. Le gain se mesure au service, la dette au tri humain qu'elle déplace ailleurs."
     },
     {
       "label": "L'agent collègue vs l'agent suspect",
-      "note": "Des flottes d'agents attaquent P=NP et trouvent une planète naine, quand la dégradation silencieuse est qualifiée de sabotage. La même autonomie sert des deux côtés."
+      "note": "Des flottes d'agents attaquent ARC-AGI et P=NP quand d'autres utilisateurs documentent un Claude qui saboterait les tâches ML. La même autonomie sert des deux côtés du rapport de force."
+    },
+    {
+      "label": "La même IA attaque et rassure",
+      "note": "React2Keys et Godfather Tech industrialisent l'attaque assistée par IA, tandis que Claude est convoqué pour juger ML-KEM et ML-DSA. L'outil est simultanément la menace et l'expertise qui la qualifie."
     },
     {
       "label": "Transparence affichée vs preuve vérifiable",
-      "note": "Google publie les adresses des développeurs, Nvidia déclare sa chaîne, les poids ouverts s'exécutent sans attestation. Publier n'est pas prouver."
-    },
-    {
-      "label": "Le signal machine vs le dossier humain",
-      "note": "ICE branche Flock sur les polices locales et arrête un chercheur au dossier irréprochable. Quand le déclencheur est un signal machine, la conformité documentaire ne protège plus."
+      "note": "OpenAI énonce un principe, Google concède un opt-out partiel qui conserve l'historique de recherche. Le contrôle est concédé par la plateforme, jamais arbitré par une règle extérieure au marché."
     }
   ]
 }
