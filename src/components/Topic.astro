@@ -1,5 +1,6 @@
 ---
 import SourceCard from "./SourceCard.astro";
+import { sanitizeInlineHtml } from "../utils/sanitize-html";
 
 interface Source {
   feed: string;
@@ -18,7 +19,7 @@ const { title, lede_html, sources } = Astro.props;
 ---
 <section class="topic">
   <h3>{title}</h3>
-  <p class="lede" set:html={lede_html}></p>
+  <p class="lede" set:html={sanitizeInlineHtml(lede_html)}></p>
   <ul class="sources">
     {sources.map((s) => <SourceCard {...s} />)}
   </ul>

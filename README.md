@@ -53,6 +53,28 @@ n8n complet du pipeline de veille. Grandes étapes :
 > contiennent **aucun secret** (n8n ne stocke jamais les valeurs dans l'export). Après import
 > dans n8n, rebranche tes propres credentials, le sous-workflow d'enrichissement et les URLs.
 
+## Validation et limites opérationnelles
+
+Les textes générés par les LLM et les flux sont traités comme des données non fiables :
+seuls `<strong>`, `<em>` et `<code>` sont conservés dans le HTML inline, et les liens
+lecteur sont limités à HTTP(S). Les tendances et les digests sont validés au build.
+
+Le commit GitHub précède le marquage Miniflux « lu » ; un échec du commit route vers une
+notification d'erreur. Les erreurs de parsing et de validation LLM arrêtent également la
+publication avant le marquage « lu », mais l'export ne configure pas de notification globale pour
+ces échecs. Le flux ne demande que 500 entrées et n'a pas de pagination : vérifier les limites et
+la pagination Miniflux pour éviter une perte lors des journées très chargées.
+
+L'export n8n ne renseigne pas l'identifiant du sous-workflow d'enrichissement et son nœud HTTP
+utilise une URL fournie au runtime. L'exposition SSRF dépend donc de la configuration déployée ;
+restreindre l'egress réseau n8n et vérifier la résolution DNS/les redirections côté instance.
+Les permissions Miniflux/GitHub et les règles de protection de l'environnement GitHub Pages ne sont pas visibles dans ce dépôt.
+
+Le build CI est limité à `contents: read`, et le déploiement est réservé à `main`. Après les mises
+à jour compatibles, `npm audit` signale encore cinq advisories (dont une critique) dans Astro et
+ses dépendances ; `npm audit fix --force` demanderait une mise à niveau majeure d'Astro, à planifier
+séparément.
+
 ## Stack
 
 - **[Astro](https://astro.build/) 5** — génération 100 % statique (`output: "static"`)
@@ -76,7 +98,7 @@ src/
 │   └── rss.xml.ts          # flux RSS
 ├── components/            # Masthead, Category, Topic, SourceCard, DigestView, …
 ├── layouts/BaseLayout.astro
-└── utils/                 # colors (catégories), momentum, format, tags
+└── utils/                 # schémas, URL HTTP(S), sanitisation HTML, couleurs, format, tags
 
 workflows/
 └── n8n-daily-digest.json  # export n8n caviardé du pipeline de veille
@@ -98,6 +120,8 @@ Prérequis : **Node 20+**.
 
 ```bash
 npm ci          # installer les dépendances
+npm run check   # vérifier le typage et les fichiers Astro
+npm test        # vérifier la sanitisation, les schémas et le workflow
 npm run dev     # serveur de dev sur http://localhost:4321
 npm run build   # build statique dans dist/
 npm run preview # prévisualiser le build
