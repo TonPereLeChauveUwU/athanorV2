@@ -3,6 +3,7 @@ import Masthead from "./Masthead.astro";
 import Category from "./Category.astro";
 import CategoryNav from "./CategoryNav.astro";
 import Appendix from "./Appendix.astro";
+import { sanitizeInlineHtml } from "../utils/sanitize-html";
 
 interface Props {
   digest: any;
@@ -13,7 +14,7 @@ const { digest } = Astro.props;
 const navCategories = digest.categories.map((c: any) => ({ slug: c.slug, name: c.name }));
 ---
 <Masthead headline={digest.headline} />
-{digest.alert && <div class="alert" set:html={digest.alert} />}
+{digest.alert && <div class="alert" set:html={sanitizeInlineHtml(digest.alert)} />}
 <CategoryNav categories={navCategories} />
 {digest.categories.map((cat: any) => <Category {...cat} />)}
 <Appendix items={digest.appendix ?? []} />

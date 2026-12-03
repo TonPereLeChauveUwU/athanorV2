@@ -3,45 +3,12 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import { formatDateLong } from "../utils/format";
 import { categoryAccent, categoryLabel, CATEGORY_ORDER } from "../utils/colors";
 import { momentumMeta } from "../utils/momentum";
-import trends from "../content/tendances.json";
+import trendsData from "../content/tendances.json";
+import { sanitizeInlineHtml } from "../utils/sanitize-html";
+import { trendsSchema } from "../utils/trends-schema";
 
-interface Theme {
-  label: string;
-  category: string;
-  first_seen: string;
-  last_seen: string;
-  momentum: string;
-  note: string;
-}
-
-interface WatchItem {
-  label: string;
-  category: string;
-  since: string;
-  note: string;
-}
-
-interface Tension {
-  label: string;
-  note: string;
-}
-
-interface Current {
-  label: string;
-  note: string;
-  categories: string[];
-}
-
-interface Synthesis {
-  headline: string;
-  narrative: string;
-}
-
-const synthesis = (trends.synthesis ?? { headline: "", narrative: "" }) as Synthesis;
-const currents = (trends.currents ?? []) as Current[];
-const themes = trends.themes as Theme[];
-const watchlist = trends.watchlist as WatchItem[];
-const tensions = trends.tensions as Tension[];
+const trends = trendsSchema.parse(trendsData);
+const { synthesis, currents, themes, watchlist, tensions } = trends;
 
 // Group themes by category, in the canonical order, dropping empty buckets.
 const themesByCategory = CATEGORY_ORDER
@@ -62,7 +29,7 @@ const description = "Le radar de la veille : thèmes de fond, signaux faibles et
       <span class="eyebrow-date">Mis à jour le {formatDateLong(trends.updated_at)}</span>
     </p>
     <h1 class="hero-headline">{synthesis.headline || "Tendances"}</h1>
-    {synthesis.narrative && <p class="hero-narrative" set:html={synthesis.narrative} />}
+    {synthesis.narrative && <p class="hero-narrative" set:html={sanitizeInlineHtml(synthesis.narrative)} />}
   </header>
 
   {currents.length > 0 && (
